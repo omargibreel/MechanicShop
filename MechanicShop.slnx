@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="D:/Projects/MechanicShop/src/MechanicShop.Api/MechanicShop.Api.csproj" Id="6279aed0-3ece-4727-ad06-234c41a0ec34" />
+    <Project Path="D:/Projects/MechanicShop/src/MechanicShop.Application/MechanicShop.Application.csproj" Id="71904673-494d-4536-b6dc-55708be5b347" />
+    <Project Path="D:/Projects/MechanicShop/src/MechanicShop.Client/MechanicShop.Client.csproj" Id="18a73ad0-e588-4653-a8a9-af4056c094da" />
+    <Project Path="D:/Projects/MechanicShop/src/MechanicShop.Contracts/MechanicShop.Contracts.csproj" Id="f6a450ab-a7f3-4659-86e0-2ae580d30860" />
+    <Project Path="D:/Projects/MechanicShop/src/MechanicShop.Domain/MechanicShop.Domain.csproj" Id="07db0611-2e0a-41c5-9ed2-ab6b929c785d" />
+    <Project Path="D:/Projects/MechanicShop/src/MechanicShop.Infrastructure/MechanicShop.Infrastructure.csproj" Id="c02b1692-fa7d-436f-b028-49aaf0434796" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
