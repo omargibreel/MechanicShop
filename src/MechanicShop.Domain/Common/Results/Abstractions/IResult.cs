@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace MechanicShop.Domain.Common.Results
+namespace MechanicShop.Domain.Common.Results.Abstractions
 {
     public interface IResult
     {

@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace MechanicShop.Domain.Common.WorkOrders
+namespace MechanicShop.Domain.WorkOrders
 {
     public static class WorkOrderErrors
     {

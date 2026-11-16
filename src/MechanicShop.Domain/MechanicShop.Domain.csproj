@@ -10,8 +10,4 @@
     <PackageReference Include="MediatR" Version="14.3.0" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Folder Include="Common\WorkOrders\Entities\" />
-  </ItemGroup>
-
 </Project>
