@@ -23,10 +23,10 @@ namespace MechanicShop.Domain.Common.Results
         public bool IsSuccess { get; }
         public bool IsError => !IsSuccess;
 
-        public List<Error>? Errors => IsError ? _errors! : [];
+        public List<Error> Errors => IsError ? _errors! : [];
         public TValue Value => IsSuccess ? _value! : default!;
 
-        private Error TopError => (_errors?.Count > 0) ? _errors![0] : default!;
+        public Error TopError => (_errors?.Count > 0) ? _errors![0] : default!;
 
 
 

@@ -48,7 +48,7 @@ namespace MechanicShop.Domain.Employees
             {
                 return EmployeeErrors.RoleInvalid;
             }
-            return new Employee(id, firstName, lastName, role);
+            return new Employee(id, firstName.Trim(), lastName.Trim(), role);
         }
     }
 }

@@ -51,6 +51,9 @@ namespace MechanicShop.Domain.Common.Results
             string code = nameof(Forbidden),
             string description = "You do not have permission to perform this operation.")
             => new Error(code, description, ErrorKind.Forbidden);
+
+        //public static Error Create(int type, string code, string description)
+        //    => new(code, description, (ErrorKind)type);
     }
 
 }
