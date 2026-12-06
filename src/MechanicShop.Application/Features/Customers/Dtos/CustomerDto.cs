@@ -12,6 +12,5 @@ namespace MechanicShop.Application.Features.Customers.Dtos
         public string Email { get; set; } = string.Empty;
         public List<VehicleDto> Vehicles { get; set; } = [];
 
-        public sealed record VehicleDto(string Make, string Model, string Year, string LicensePlate);
     }
 }

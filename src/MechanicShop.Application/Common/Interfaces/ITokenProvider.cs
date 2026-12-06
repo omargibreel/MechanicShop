@@ -1,0 +1,17 @@
+﻿using MechanicShop.Application.Features.Identity;
+using MechanicShop.Application.Features.Identity.Dto;
+using MechanicShop.Domain.Common.Results;
+using System;
+using System.Collections.Generic;
+using System.Security.Claims;
+using System.Text;
+
+namespace MechanicShop.Application.Common.Interfaces
+{
+    public interface ITokenProvider
+    {
+        Task<Result<TokenResponse>> GenerateJwtTokenAsync(AppUserDto user, CancellationToken ct = default);
+
+        ClaimsPrincipal? GetPrincipalFromExpiredToken(string token);
+    }
+}

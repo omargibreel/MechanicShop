@@ -7,9 +7,7 @@ using MechanicShop.Domain.RepairTasks.Parts;
 using MechanicShop.Domain.WorkOrders;
 using MechanicShop.Domain.WorkOrders.Billing;
 using Microsoft.EntityFrameworkCore;
-using System;
-using System.Collections.Generic;
-using System.Text;
+
 
 namespace MechanicShop.Application.Common.Interfaces
 {
